@@ -1,0 +1,6 @@
+{
+  "name": "Pedal Prestige School",
+  "description": "Official website of Pedal Prestige School in Greater Accra Region, Ghana. Learn. Excel and Lead — Kindergarten, Primary, and Junior High School.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
